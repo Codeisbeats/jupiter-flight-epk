@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<!--
+    Created by: Jorge Luna
+    Project: Jupiter Flight Electronic Press Kit
+    Description: An interactive electronic press kit featuring
+    the band's biography, music, photography, videos, and booking information.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jupiter Flight | Official Electronic Press Kit</title>
+<link rel="stylesheet" href="style.css">
+<!-- Load jQuery before the JavaScript application. -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<style>
+    /* Set the overall appearance of the website. */
+    * {
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        margin: 0;
+        background-color: #080808;
+        color: #eeeeee;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+    }
+
+    /* Style the main header. */
+    header {
+        min-height: 400px;
+        padding: 100px 20px 60px;
+        text-align: center;
+        background: linear-gradient(#000000, #181818);
+        border-bottom: 1px solid #777777;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: clamp(38px, 8vw, 76px);
+        letter-spacing: 12px;
+        color: #f5f5f5;
+        text-shadow: 2px 2px 12px #777777;
+    }
+
+    header p {
+        color: #aaaaaa;
+        letter-spacing: 5px;
+        text-transform: uppercase;
+    }
+
+    /* Navigation links. */
+    nav {
+        margin-top: 35px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px 12px;
+        color: #cccccc;
+        text-decoration: none;
+        text-transform: uppercase;
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    nav a:hover {
+        color: white;
+        text-shadow: 0 0 10px white;
+    }
+
+    /* Main content sections. */
+    main {
+        max-width: 1100px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    section {
+        padding: 75px 20px;
+        border-bottom: 1px solid #333333;
+    }
+
+    section h2 {
+        margin-bottom: 25px;
+        color: #dddddd;
+        font-size: 30px;
+        letter-spacing: 5px;
+        text-transform: uppercase;
+    }
+
+    section p {
+        max-width: 750px;
+        color: #aaaaaa;
+    }
+
+    /* Style music and contact links. */
+    .button {
+        display: inline-block;
+        margin: 10px 8px 10px 0;
+        padding: 12px 22px;
+        border: 1px solid #999999;
+        color: #eeeeee;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .button:hover {
+        background-color: #eeeeee;
+        color: #080808;
+    }
+
+    /* Photo gallery layout. */
+    #photo-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .gallery-placeholder {
+        min-height: 180px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        border: 1px solid #555555;
+        color: #888888;
+        text-align: center;
+    }
+
+    /* Video presentation. */
+    .video-container {
+        position: relative;
+        width: 100%;
+        max-width: 750px;
+        margin-top: 25px;
+        padding-bottom: 56.25%;
+        height: 0;
+    }
+
+    .video-container iframe {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        border: 0;
+        top: 0;
+        left: 0;
+    }
+
+    /* Booking contact section. */
+    .contact-email {
+        font-size: 20px;
+        color: #eeeeee;
+        text-decoration: none;
+    }
+
+    .contact-email:hover {
+        text-decoration: underline;
+    }
+
+    /* Footer. */
+    footer {
+        padding: 35px 20px;
+        text-align: center;
+        color: #777777;
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    /* Mobile-friendly adjustments. */
+    @media (max-width: 600px) {
+        header {
+            padding-top: 75px;
+        }
+
+        header h1 {
+            letter-spacing: 5px;
+        }
+
+        nav a {
+            margin: 8px;
+        }
+
+        section {
+            padding: 50px 10px;
+        }
+    }
+</style>
+</head>
+<body>
+<!-- Main band introduction and navigation. -->
+<header>
+    <h1>JUPITER FLIGHT</h1>
+    <p>Independent Music | San Diego, California</p>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#music">Music</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#videos">Videos</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- Band biography. -->
+    <section id="about">
+        <h2>About Jupiter Flight</h2>
+
+        <p>
+            Jupiter Flight is an independent San Diego band
+            blending dark post-punk atmospheres, melodic tension,
+            and high-energy rock.
+        </p>
+
+        <p>
+            Formed by three brothers and later joined by a
+            longtime friend, the band has developed its own
+            sound through independent recording, live
+            performances, and creative collaboration.
+        </p>
+    </section>
+
+    <!-- Music and streaming links. -->
+    <section id="music">
+        <h2>Music</h2>
+
+        <p>
+            Explore music from Jupiter Flight, including tracks
+            from the EP Time Capsule.
+        </p>
+
+        <a class="button"
+           href="https://music.apple.com/us/album/part-of-my-design/1725385028?i=1725385032"
+           target="_blank">
+            Part of My Design
+        </a>
+
+        <a class="button"
+           href="https://music.apple.com/us/album/palace-of-calamity/1725385028?i=1725385031"
+           target="_blank">
+            Palace of Calamity
+        </a>
+
+        <a class="button"
+           href="https://music.apple.com/us/album/dance-with-the-roulette/1725385028?i=1725385029"
+           target="_blank">
+            Dance with the Roulette
+        </a>
+
+        <a class="button"
+           href="https://music.apple.com/us/album/before-the-night/1725385028?i=1725385030"
+           target="_blank">
+            Before the Night
+        </a>
+
+        <p>
+            <a class="button"
+               href="https://on.soundcloud.com/EZC5O7gAlv9UWvWhHG"
+               target="_blank">
+                Listen on SoundCloud
+            </a>
+        </p>
+    </section>
+
+    <!-- Interactive photography gallery. -->
+    <section id="gallery">
+        <h2>Live Photography</h2>
+
+        <p>
+            A look inside Jupiter Flight's live performances
+            and visual identity.
+        </p>
+
+        <div id="photo-gallery">
+            <div class="gallery-placeholder">
+                Band Photography
+            </div>
+
+            <div class="gallery-placeholder">
+                Live Performances
+            </div>
+
+            <div class="gallery-placeholder">
+                Behind the Scenes
+            </div>
+        </div>
+    </section>
+
+    <!-- Video section. -->
+    <section id="videos">
+        <h2>Videos</h2>
+
+        <p>
+            Explore video projects and visual documentation
+            connected to Jupiter Flight.
+        </p>
+
+        <div class="video-container">
+            <iframe
+                src="https://www.youtube.com/embed/YPELU8LJ6GM"
+                title="Jupiter Flight Documentary"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <p>
+            <a class="button"
+               href="https://youtu.be/cwV1b74yFb8"
+               target="_blank">
+                Watch Short Film: No
+            </a>
+        </p>
+    </section>
+
+    <!-- Booking and professional contact information. -->
+    <section id="contact">
+        <h2>Booking & Contact</h2>
+
+        <p>
+            For booking inquiries, festival opportunities,
+            media requests, and professional collaborations,
+            contact Jupiter Flight.
+        </p>
+
+        <a class="contact-email"
+           href="mailto:jupiterflightband@gmail.com">
+            jupiterflightband@gmail.com
+        </a>
+    </section>
+
+</main>
+
+<!-- Website footer. -->
+<footer>
+    <p>JUPITER FLIGHT | SAN DIEGO, CALIFORNIA</p>
+    <p>Official Electronic Press Kit</p>
+</footer>
+
+<script>
+    // Wait until the webpage is ready before running JavaScript.
+    $(document).ready(function () {
+
+        // Display a welcome message in the browser console.
+        console.log("Welcome to the Jupiter Flight EPK!");
+
+        // Select every navigation link.
+        const navigationLinks = $("nav a");
+
+        // Add an event listener to each navigation link.
+        navigationLinks.on("click", function () {
+
+            // Read the destination of the selected link.
+            const destination = $(this).attr("href");
+
+            // Display the selected destination in the console.
+            console.log("Navigation selected: " + destination);
+        });
+
+        // Store the band's name in browser storage.
+        localStorage.setItem("bandName", "Jupiter Flight");
+
+        // Retrieve the saved band name.
+        const savedBandName = localStorage.getItem("bandName");
+
+        // Display the saved band name.
+        console.log("Saved band name: " + savedBandName);
+
+        // Add a welcome message to the browser after a short delay.
+        setTimeout(function () {
+            console.log("Thanks for visiting Jupiter Flight!");
+        }, 2000);
+
+    });
+</script>
+</body>
+</html>
