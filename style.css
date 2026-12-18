@@ -1,0 +1,182 @@
+/* =================================
+JUPITER FLIGHT EPK
+Main Website Styling
+================================= */
+
+/* Overall website appearance */
+* {
+  box-sizing: border-box;
+  }
+  
+  html {
+  scroll-behavior: smooth;
+  }
+  
+  body {
+  margin: 0;
+  background-color: #080808;
+  color: #eeeeee;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  }
+  
+  /* Main header */
+  header {
+  min-height: 400px;
+  padding: 100px 20px 60px;
+  text-align: center;
+  background: linear-gradient(#000000, #181818);
+  border-bottom: 1px solid #777777;
+  }
+  
+  header h1 {
+  margin: 0;
+  font-size: clamp(38px, 8vw, 76px);
+  letter-spacing: 12px;
+  color: #f5f5f5;
+  text-shadow: 2px 2px 12px #777777;
+  }
+  
+  header p {
+  color: #aaaaaa;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  }
+  
+  /* Navigation */
+  nav {
+  margin-top: 35px;
+  }
+  
+  nav a {
+  display: inline-block;
+  margin: 8px 12px;
+  color: #cccccc;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 2px;
+  }
+  
+  nav a:hover {
+  color: white;
+  text-shadow: 0 0 10px white;
+  }
+  
+  /* Main content */
+  main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  }
+  
+  section {
+  padding: 75px 20px;
+  border-bottom: 1px solid #333333;
+  }
+  
+  section h2 {
+  margin-bottom: 25px;
+  color: #dddddd;
+  font-size: 30px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  }
+  
+  section p {
+  max-width: 750px;
+  color: #aaaaaa;
+  }
+  
+  /* Music and contact buttons */
+  .button {
+  display: inline-block;
+  margin: 10px 8px 10px 0;
+  padding: 12px 22px;
+  border: 1px solid #999999;
+  color: #eeeeee;
+  text-decoration: none;
+  transition: 0.3s;
+  }
+  
+  .button:hover {
+  background-color: #eeeeee;
+  color: #080808;
+  }
+  
+  /* Photography gallery */
+  #photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+  }
+  
+  .gallery-placeholder {
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  border: 1px solid #555555;
+  color: #888888;
+  text-align: center;
+  }
+  
+  /* Video section */
+  .video-container {
+  position: relative;
+  width: 100%;
+  max-width: 750px;
+  margin-top: 25px;
+  padding-bottom: 56.25%;
+  height: 0;
+  }
+  
+  .video-container iframe {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  top: 0;
+  left: 0;
+  }
+  
+  /* Booking contact */
+  .contact-email {
+  font-size: 20px;
+  color: #eeeeee;
+  text-decoration: none;
+  }
+  
+  .contact-email:hover {
+  text-decoration: underline;
+  }
+  
+  /* Footer */
+  footer {
+  padding: 35px 20px;
+  text-align: center;
+  color: #777777;
+  font-size: 13px;
+  letter-spacing: 2px;
+  }
+  
+  /* Mobile-friendly layout */
+  @media (max-width: 600px) {
+  header {
+  padding-top: 75px;
+  }
+  
+  header h1 {
+  letter-spacing: 5px;
+  }
+  
+  nav a {
+  margin: 8px;
+  }
+  
+  section {
+  padding: 50px 10px;
+  }
+  }
